@@ -27,7 +27,7 @@ public class AccessingDataCassandraApplication {
 			vetRepository.deleteAll();
 
 			Vet john = new Vet(UUID.randomUUID(), "John", "Doe", new HashSet<>(List.of("surgery")));
-			Vet jane = new Vet(UUID.randomUUID(), "Jane", "Doe", new HashSet<>(List.of("radiology, surgery")));
+			Vet jane = new Vet(UUID.randomUUID(), "Jane", "Doe", new HashSet<>(List.of("radiology", "surgery")));
 
 			Vet savedJohn = vetRepository.save(john);
 			vetRepository.save(jane);
